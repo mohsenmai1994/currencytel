@@ -236,5 +236,104 @@
   <div id="detailBackdrop" class="detail-backdrop" hidden></div>
   <aside id="detailSheet" class="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden><div class="detail-sheet-top"><span class="detail-handle"></span><button id="detailClose" type="button" class="icon-button" aria-label="بستن پنجره">×</button></div><div id="detailContent"></div></aside>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- CurrencyTel: isolated Bazaar update popup (no version checks or app changes). -->
+  <style id="ct-bazaar-popup-only-style">
+    #ct-bazaar-popup[hidden] { display: none !important; }
+    #ct-bazaar-popup {
+      position: fixed; inset: 0; z-index: 99999;
+      display: flex; align-items: center; justify-content: center;
+      padding: max(18px, env(safe-area-inset-top)) 18px max(18px, env(safe-area-inset-bottom));
+      background: rgba(5, 12, 22, .76);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+      box-sizing: border-box;
+    }
+    #ct-bazaar-popup, #ct-bazaar-popup * { box-sizing: border-box; }
+    #ct-bazaar-popup .ct-popup-box {
+      width: min(100%, 410px); max-height: calc(100dvh - 36px); overflow-y: auto;
+      background: var(--panel, #142131); color: var(--text, #edf4f8);
+      border: 1px solid var(--border, #283a4c); border-radius: 24px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, .34);
+      padding: 28px 23px 22px; text-align: right;
+      font-family: Vazirmatn, Tahoma, sans-serif;
+    }
+    #ct-bazaar-popup .ct-popup-symbol {
+      display: grid; place-items: center;
+      width: 52px; height: 52px; border-radius: 16px;
+      color: #07302e; background: linear-gradient(135deg, #81e6d4, #39b6a8);
+      margin-bottom: 18px; font-size: 26px; font-weight: 800;
+    }
+    #ct-bazaar-popup .ct-popup-kicker {
+      color: var(--teal, #55d1c0); font-size: 12px; font-weight: 700;
+      margin: 0 0 7px; line-height: 1.8;
+    }
+    #ct-bazaar-popup .ct-popup-title {
+      color: var(--text, #edf4f8); font: 800 21px/1.7 Vazirmatn, Tahoma, sans-serif;
+      margin: 0 0 9px;
+    }
+    #ct-bazaar-popup .ct-popup-desc {
+      color: var(--muted, #9cb0bd); font-size: 13px; font-weight: 400;
+      line-height: 2; margin: 0 0 23px;
+    }
+    #ct-bazaar-popup .ct-popup-buttons { display: grid; gap: 10px; }
+    #ct-bazaar-popup .ct-popup-update,
+    #ct-bazaar-popup .ct-popup-later {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; min-height: 48px; padding: 10px 16px; border-radius: 13px;
+      font: 700 13px/1.6 Vazirmatn, Tahoma, sans-serif;
+      cursor: pointer; text-align: center; text-decoration: none;
+    }
+    #ct-bazaar-popup .ct-popup-update { background: #55d1c0; color: #082c2a; border: 1px solid #55d1c0; }
+    #ct-bazaar-popup .ct-popup-later { background: transparent; color: var(--text, #edf4f8); border: 1px solid var(--border, #283a4c); }
+    #ct-bazaar-popup .ct-popup-update:focus-visible,
+    #ct-bazaar-popup .ct-popup-later:focus-visible { outline: 3px solid var(--teal, #55d1c0); outline-offset: 3px; }
+    @media(max-width: 400px) { #ct-bazaar-popup .ct-popup-box { padding: 22px 18px 19px; } }
+  </style>
+  <div id="ct-bazaar-popup" hidden>
+    <section class="ct-popup-box" dir="rtl" role="dialog" aria-modal="true" aria-labelledby="ct-bazaar-popup-title" aria-describedby="ct-bazaar-popup-desc">
+      <span class="ct-popup-symbol" aria-hidden="true">↥</span>
+      <p class="ct-popup-kicker">به‌روزرسانی کرنسی‌تل</p>
+      <h2 class="ct-popup-title" id="ct-bazaar-popup-title">نسخه جدید آماده است!</h2>
+      <p class="ct-popup-desc" id="ct-bazaar-popup-desc">برای دریافت جدیدترین نسخه کرنسی‌تل، برنامه را از کافه‌بازار به‌روزرسانی کنید.</p>
+      <div class="ct-popup-buttons">
+        <a class="ct-popup-update" id="ct-bazaar-popup-link" href="https://cafebazaar.ir/app/com.mohsen.currencytel">به‌روزرسانی از کافه‌بازار</a>
+        <button class="ct-popup-later" id="ct-bazaar-popup-later" type="button">بعداً</button>
+      </div>
+    </section>
+  </div>
+  <script id="ct-bazaar-popup-only-script">
+    (() => {
+      const modal = document.getElementById('ct-bazaar-popup');
+      const later = document.getElementById('ct-bazaar-popup-later');
+      const update = document.getElementById('ct-bazaar-popup-link');
+      const key = 'ct-bazaar-popup-closed-session';
+      const isAndroid = /Android/i.test(navigator.userAgent || '');
+      let previousFocus = null;
+      const remember = () => { try { sessionStorage.setItem(key, '1'); } catch (_) {} };
+      const wasClosed = () => { try { return sessionStorage.getItem(key) === '1'; } catch (_) { return false; } };
+      function close() {
+        remember();
+        modal.hidden = true;
+        document.removeEventListener('keydown', onKeydown);
+        if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
+      }
+      function onKeydown(event) {
+        if (event.key === 'Escape') { close(); return; }
+        if (event.key === 'Tab') {
+          if (event.shiftKey && document.activeElement === update) { event.preventDefault(); later.focus(); }
+          else if (!event.shiftKey && document.activeElement === later) { event.preventDefault(); update.focus(); }
+        }
+      }
+      later.addEventListener('click', close);
+      update.addEventListener('click', remember);
+      modal.addEventListener('click', (event) => { if (event.target === modal) close(); });
+      if (isAndroid && !wasClosed()) {
+        previousFocus = document.activeElement;
+        modal.hidden = false;
+        update.focus();
+        document.addEventListener('keydown', onKeydown);
+      }
+    })();
+  </script>
 </body>
 </html>
