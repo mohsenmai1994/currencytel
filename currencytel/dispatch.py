@@ -113,4 +113,9 @@ def dispatch(report, digest, dry_run=False):
         except Exception as exc:
             outcomes[name] = "failed"
             LOG.error("%s: %s", name, exc)
+    # Optional fan-out in the SAME collector / existing workflow. Preserve the
+    # strict Tehran slot guard and do not alter the owner's Telegram receipt.
+    if not dry_run and 'telegram' in enabled_platforms() and _telegram_allowed(slot, allowed):
+        from .channel_delivery import send_to_active_channels
+        outcomes['subscriber_channels'] = send_to_active_channels(report, slot)
     return outcomes
