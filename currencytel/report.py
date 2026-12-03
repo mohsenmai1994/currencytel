@@ -14,7 +14,7 @@ SOCIAL_GROUPS = (
     ('🌐 انرژی و رمزارز', SOCIAL[11:]),
 )
 HEADER_HASHTAGS = '#نرخ_ارز #سکه #طلا #دلار #بیتکوین'
-SIGNATURE = 'ID: @currencytel'
+SIGNATURE = 'ID: @currencytel\n🌐 وب‌سایت: https://currencytel.ir'
 
 
 def fmt(value: Decimal) -> str:
