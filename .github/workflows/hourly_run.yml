@@ -185,6 +185,15 @@ jobs:
           RUBINO_MIN_HOURS: ${{ vars.RUBINO_MIN_HOURS || '4' }}
         run: python scripts/post_rubino.py
 
+      # Separate optional feeds: a core collection failure does not prevent this step.
+      # No channel publishing or credential changes.
+      - name: Collect supplemental markets
+        if: always() && !cancelled() && steps.slot.outputs.market == '1'
+        continue-on-error: true
+        run: |
+          python -m pip install -r requirements-market-sources.txt
+          timeout --kill-after=5s 90s python -m scripts.collect_market_sources
+
       # Fetch snapshot within the existing Cron-Job.org-triggered workflow.
       # The failure of an optional exchange must not stop market/news publishing.
       - name: Update Bitcoin Smart Money (best effort)
