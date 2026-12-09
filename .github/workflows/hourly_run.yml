@@ -207,13 +207,13 @@ jobs:
 
       # Calendar only: runs on the existing external tick, regardless of price slots.
       # A failure cannot stop the existing commit/publishing steps. No social posts.
-      - name: Collect Forex Factory economic calendar
+      - name: Collect biquote economic calendar
         if: ${{ !cancelled() }}
         continue-on-error: true
         shell: bash
         run: |
           node --version
-          timeout --kill-after=3s 30s node scripts/forex-calendar/collect.cjs
+          timeout --kill-after=3s 30s node scripts/forex-calendar/biquote.cjs
 
       - name: Commit only generated public data and publishing state
         if: always()
