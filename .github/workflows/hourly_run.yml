@@ -205,6 +205,16 @@ jobs:
           trap 'rm -f data/smart-money.tmp' EXIT
           timeout --kill-after=5s 45s python scripts/collect_smart_money.py
 
+      # Calendar only: runs on the existing external tick, regardless of price slots.
+      # A failure cannot stop the existing commit/publishing steps. No social posts.
+      - name: Collect Forex Factory economic calendar
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          node --version
+          timeout --kill-after=3s 30s node scripts/forex-calendar/collect.cjs
+
       - name: Commit only generated public data and publishing state
         if: always()
         shell: bash
