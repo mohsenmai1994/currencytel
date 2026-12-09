@@ -91,9 +91,27 @@ def compact_history(points, now=None, max_points=2500, retention_days=HISTORY_DA
         age = (now - date).total_seconds()
         size = _interval_seconds(max(age, 0))
         bucket = int(date.timestamp()) // size
-        by_bucket[(size, bucket)] = (date, point)  # latest actual sample
-    result = [item[1] for item in sorted(by_bucket.values(), key=lambda entry: entry[0])]
-    return result[-max(1, max_points):]
+        stream = point.get("stream", "core")
+        if not isinstance(stream, str): stream = "core"
+        by_bucket[(stream, size, bucket)] = (date, point)  # separate real sampling streams
+    streams = {}
+    for (stream, _, _), entry in by_bucket.items():
+        streams.setdefault(stream, []).append(entry)
+    kept = []
+    for stream, entries in streams.items():
+        limit = max(1, max_points) if stream == "core" else min(1000, max(1, max_points))
+        kept.extend(sorted(entries, key=lambda entry: entry[0])[-limit:])
+    result = [entry[1] for entry in sorted(kept, key=lambda entry: entry[0])]
+    # The Node relay accepts at most 15 MiB. Preserve the newest actual
+    # observations, and reserve space for wrapper fields and UTF-8 encoding.
+    budget = 13 * 1024 * 1024
+    sizes = [len(json.dumps(point, ensure_ascii=False, separators=(',', ':')).encode('utf-8')) + 1 for point in result]
+    total = sum(sizes)
+    start = 0
+    while total > budget and start < len(result) - 1:
+        total -= sizes[start]
+        start += 1
+    return result[start:]
 
 
 
@@ -192,6 +210,15 @@ def save_market(quotes: dict[str, MarketQuote], max_history=2500):
         'extra_count': len(extras), 'channel': 'currencytel', 'bot': 'currencytel_bot',
         'items': [{**q.to_dict(), **daily_changes.get(q.asset.key, {})} for q in ordered + extras],
     }
+    # Preserve the last supplemental snapshot during a core collection. The
+    # independent workflow step refreshes it even if this collector fails.
+    from .sources.supplemental import merge_snapshot, cached_valid, now_utc
+    extra = read_json(DATA / "market-extra.json", {})
+    if isinstance(extra, dict):
+        stamp_now = now_utc()
+        extra = {**extra, "items": [{**r, "data_status": "cached"} for r in extra.get("items", [])
+            if isinstance(r, dict) and cached_valid(r, stamp_now)]}
+        market = merge_snapshot(market, extra)
     values = {k: str(item.value) for k, item in quotes.items()}
     # Log a new observation even if prices stay flat; no synthetic data is made.
     # The compaction function controls sample density for a bounded public file.

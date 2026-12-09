@@ -24,7 +24,7 @@ class MarketQuote:
         value = self.asset
         result = dict(id=value.key, label=value.label, category=value.category,
              value=str(self.value), unit=value.unit,
-             received_at=self.received_at, social=value.social)
+             received_at=self.received_at, social=value.social, source=self.source)
         for key in ('buy','change_pct','day_high','day_low','usd_value','toman_value','bubble_pct'):
             amount = getattr(self,key)
             if amount is not None: result[key] = str(amount)

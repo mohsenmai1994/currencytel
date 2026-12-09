@@ -8,13 +8,13 @@ const el=id=>document.getElementById(id);
 const state={items:[],history:[],filter:'all',query:'',sort:'default',favorites:new Set(),snapshot:null,loading:false,chartRange:'24h',slide:0,slidePaused:false};
 const tehranDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tehran',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 function dailyChange(q){
-  if(!q || state.snapshot?.market_day !== tehranDay())return null;
+  if(!q || (!q.source_id && state.snapshot?.market_day !== tehranDay()))return null;
   const raw=q.day_change_pct;
   return raw===undefined||raw===null||raw===''||!Number.isFinite(Number(raw))?null:Number(raw);
 }
 function changeLabel(q){return changeText(dailyChange(q));}
 function dailyAmount(q){
-  if(!q || state.snapshot?.market_day!==tehranDay() || q.day_change===undefined || !Number.isFinite(Number(q.day_change)))return null;
+  if(!q || (!q.source_id && state.snapshot?.market_day!==tehranDay()) || q.day_change===undefined || !Number.isFinite(Number(q.day_change)))return null;
   const amount=Number(q.day_change);
   return `${amount>0?'+':''}${number(amount,4)} ${q.unit}`;
 }
@@ -73,13 +73,17 @@ function filteredItems(){
   if(state.sort==='change_desc')items.sort((a,b)=>Number(dailyChange(b)??-999)-Number(dailyChange(a)??-999));
   return items;
 }
+function sourceMeta(q){
+  if(!q.source_id)return q.id.toUpperCase()+' · '+(categories[q.category]||'سایر');
+  return [q.source||'منبع ثبت نشده',q.source_date||'تاریخ نامشخص',q.data_status==='cached'?'آخرین داده ذخیره‌شده':''].filter(Boolean).join(' · ');
+}
 function renderRows(){
   const data=filteredItems();
   const tbody=el('priceRows');
   if(!data.length){tbody.innerHTML='<tr><td class="blank-state" colspan="4">موردی پیدا نشد. فیلتر یا عبارت جستجو را تغییر دهید.</td></tr>';return;}
   tbody.innerHTML=data.map((q,index)=>{
     const [text,kind]=changeLabel(q);
-    return `<tr data-detail="${safe(q.id)}" tabindex="0" aria-label="جزئیات ${safe(q.label)}"><td><div class="asset-title"><span class="asset-symbol">${safe(categoryIcons[q.category]||'◌')}</span><div>${safe(q.label)}<span class="asset-meta">${safe(q.id.toUpperCase())} · ${safe(categories[q.category]||'سایر')}</span></div></div></td><td><span class="money-number">${number(q.value)}</span><span class="money-unit">${safe(q.unit)}</span></td><td><span class="change ${kind}">${text}</span></td><td><button class="favorite-btn ${state.favorites.has(q.id)?'saved':''}" type="button" data-favorite="${safe(q.id)}" aria-pressed="${state.favorites.has(q.id)}" aria-label="${safe(q.label)}: علاقه‌مندی">${state.favorites.has(q.id)?'★':'☆'}</button></td></tr>`;
+    return `<tr data-detail="${safe(q.id)}" tabindex="0" aria-label="جزئیات ${safe(q.label)}"><td><div class="asset-title"><span class="asset-symbol">${safe(categoryIcons[q.category]||'◌')}</span><div>${safe(q.label)}<span class="asset-meta">${safe(sourceMeta(q))}</span></div></div></td><td><span class="money-number">${number(q.value)}</span><span class="money-unit">${safe(q.unit)}</span></td><td><span class="change ${kind}">${text}</span></td><td><button class="favorite-btn ${state.favorites.has(q.id)?'saved':''}" type="button" data-favorite="${safe(q.id)}" aria-pressed="${state.favorites.has(q.id)}" aria-label="${safe(q.label)}: علاقه‌مندی">${state.favorites.has(q.id)?'★':'☆'}</button></td></tr>`;
   }).join('');
   window.dispatchEvent(new Event('ct:ads-slots-updated'));
 }
@@ -167,6 +171,13 @@ function openDetail(id){
   const q=state.items.find(x=>x.id===id);if(!q)return;
   const [change,kind]=changeLabel(q);
   const metrics=[];
+  if(q.source)metrics.push(detailMetric('منبع داده',q.source));
+  if(q.source_id){
+    const frequency={'daily':'مرجع روزانه','monthly':'میانگین ماهانه','exchange-close':'آخرین داده معاملاتی'};
+    metrics.push(detailMetric('نوع داده',frequency[q.frequency]||'ثبت‌شده'));
+    metrics.push(detailMetric('تاریخ داده در منبع',q.source_date||'اعلام نشده'));
+    if(q.data_status==='cached')metrics.push(detailMetric('تازگی داده','آخرین داده ذخیره‌شده؛ دریافت تازه موفق نبوده'));
+  }
   metrics.push(detailMetric('تغییر از شروع روز',change));
   if(dailyAmount(q)!==null)metrics.push(detailMetric('مقدار تغییر امروز',dailyAmount(q)));
   if(q.day_open!==undefined && state.snapshot?.market_day===tehranDay()){metrics.push(detailMetric('اولین نرخ ثبت‌شده امروز',`${number(q.day_open)} ${q.unit}`));metrics.push(detailMetric('زمان مبنا',when(q.day_open_at)));}
@@ -175,7 +186,7 @@ function openDetail(id){
   if(q.toman_value!==undefined)metrics.push(detailMetric('قیمت تومانی',`${number(q.toman_value)} تومان`));
   if(q.bubble_pct!==undefined)metrics.push(detailMetric('حباب',`${number(q.bubble_pct,2)}٪`));
   if(q.market_status)metrics.push(detailMetric('وضعیت بازار',String(q.market_status)));
-  el('detailContent').innerHTML=`<div class="eyebrow">${safe(categories[q.category]||'بازار')}</div><h2 id="detailTitle">${safe(q.label)}</h2><div class="detail-intro">${safe(q.id.toUpperCase())} · آخرین نرخ ثبت‌شده</div><div class="detail-price">${number(q.value)}</div><div class="detail-unit">${safe(q.unit)} <span class="change ${kind}" dir="ltr">${change}</span></div><div class="detail-grid">${metrics.join('')}</div><div class="detail-spark-panel"><div class="detail-spark-heading"><strong>روند ثبت‌شده ۷ روز اخیر</strong><button id="detailFullChart" type="button" class="detail-chart-link" data-full-chart="${safe(q.id)}">تحلیل کامل ←</button></div><div class="detail-spark-wrap"><svg id="detailHistoryChart" role="img" aria-label="روند ۷ روز اخیر"></svg><div id="detailChartEmpty" class="mini-empty" hidden>هنوز داده کافی ثبت نشده</div></div></div><p class="detail-note">زمان دریافت: ${safe(when(q.received_at||state.snapshot?.fetched_at))}. اطلاعات صرفاً جهت اطلاع‌رسانی است.</p>`;
+  el('detailContent').innerHTML=`<div class="eyebrow">${safe(categories[q.category]||'بازار')}</div><h2 id="detailTitle">${safe(q.label)}</h2><div class="detail-intro">${safe(q.source_id?(q.source||q.id):q.id.toUpperCase())} · آخرین نرخ ثبت‌شده</div><div class="detail-price">${number(q.value)}</div><div class="detail-unit">${safe(q.unit)} <span class="change ${kind}" dir="ltr">${change}</span></div><div class="detail-grid">${metrics.join('')}</div><div class="detail-spark-panel"><div class="detail-spark-heading"><strong>روند ثبت‌شده ۷ روز اخیر</strong><button id="detailFullChart" type="button" class="detail-chart-link" data-full-chart="${safe(q.id)}">تحلیل کامل ←</button></div><div class="detail-spark-wrap"><svg id="detailHistoryChart" role="img" aria-label="روند ۷ روز اخیر"></svg><div id="detailChartEmpty" class="mini-empty" hidden>هنوز داده کافی ثبت نشده</div></div></div><p class="detail-note">زمان دریافت: ${safe(when(q.received_at||state.snapshot?.fetched_at))}. اطلاعات صرفاً جهت اطلاع‌رسانی است.</p>`;
   el('detailBackdrop').hidden=false;el('detailSheet').hidden=false;
   document.body.style.overflow='hidden';
   drawHistory(el('detailHistoryChart'),state.history,id,{range:'7d',compact:true,emptyEl:el('detailChartEmpty')});
