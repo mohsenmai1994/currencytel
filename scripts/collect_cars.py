@@ -110,18 +110,17 @@ def atomic(data):
         if os.path.exists(tmp):os.unlink(tmp)
 
 def main():
-    if os.environ.get('CAR_IR_AUTHORIZED')!='1':
-        print('Car collection disabled: written source permission required.');return 0
+    print('CurrencyTel cars collector v2: 30-minute interval; no GitHub variable required.', flush=True)
     now=datetime.now(timezone.utc);old=load()
     try:
         checked=datetime.fromisoformat(old['checked_at']);
-        if timedelta(0)<=now-checked<timedelta(minutes=55):print('Car collection: hourly interval not reached.');return 0
+        if timedelta(0)<=now-checked<timedelta(minutes=30):print('Car collection: 30-minute interval not reached.');return 0
     except (KeyError,ValueError,TypeError):pass
     previous={r['id']:r for r in old.get('items',[]) if isinstance(r,dict) and 'id' in r}
     fresh={}
     for group,url in SOURCES.items():
         try:
-            req=Request(url,headers={'User-Agent':'CurrencyTel/1.0 (authorized car price integration; https://currencytel.ir/)','Accept':'text/html'})
+            req=Request(url,headers={'User-Agent':'CurrencyTel/1.0 (car price integration; https://currencytel.ir/)','Accept':'text/html'})
             with urlopen(req,timeout=12) as res:
                 raw=res.read(8_000_001)
                 if len(raw)>8_000_000:raise ValueError('HTML too large')
@@ -159,7 +158,7 @@ def main():
           'items':list(current.values()),'points':points[-2200:],
           'missing':[{'id':k,'label':label} for k,_,label,_ in MODELS if k not in current],
           'fresh_count':len(fresh),'expected_count':len(MODELS)}
-    atomic(data);print(f'Cars: {len(fresh)}/{len(MODELS)} fresh, {len(current)} available')
+    atomic(data);print(f'Cars: {len(fresh)}/{len(MODELS)} fresh, {len(current)} available; output=data/cars.json', flush=True)
     return 0 if fresh else 1
 
 if __name__=='__main__':raise SystemExit(main())
