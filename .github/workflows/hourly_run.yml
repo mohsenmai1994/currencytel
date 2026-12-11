@@ -215,6 +215,14 @@ jobs:
           node --version
           timeout --kill-after=3s 30s node scripts/forex-calendar/biquote.cjs
 
+      # Domestic cars: independent, hourly throttle inside collector. No channel posts.
+      - name: Collect domestic car prices
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          CAR_IR_AUTHORIZED: ${{ vars.CAR_IR_AUTHORIZED || '0' }}
+        run: timeout --kill-after=3s 32s python scripts/collect_cars.py
+
       - name: Commit only generated public data and publishing state
         if: always()
         shell: bash
