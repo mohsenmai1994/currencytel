@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-13T21:48:15.021Z",
+  "fetchedAt": "2026-12-13T21:50:30.081Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 3,
-  "actualFetchedAt": "2026-12-13T21:48:15.021Z",
+  "actualFetchedAt": "2026-12-13T21:50:30.081Z",
   "forecastCount": 213,
   "previousCount": 261,
   "elapsedIndicators": 3,
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-13T21:48:15.021Z"
+      "actualFetchedAt": "2026-12-13T21:50:30.081Z"
     },
     {
       "title": "Electronic Card Retail Sales m/m",
@@ -46,7 +46,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-13T21:48:15.021Z"
+      "actualFetchedAt": "2026-12-13T21:50:30.081Z"
     },
     {
       "title": "Electronic Card Retail Sales y/y",
@@ -64,7 +64,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-13T21:48:15.021Z"
+      "actualFetchedAt": "2026-12-13T21:50:30.081Z"
     },
     {
       "title": "BoJ Tankan Large All Industry Capex",
