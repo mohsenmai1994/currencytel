@@ -2,14 +2,14 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-13T23:48:22.109Z",
+  "fetchedAt": "2026-12-13T23:50:31.137Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 3,
-  "actualFetchedAt": "2026-12-13T23:48:22.109Z",
+  "actualCount": 7,
+  "actualFetchedAt": "2026-12-13T23:50:31.137Z",
   "forecastCount": 213,
   "previousCount": 261,
-  "elapsedIndicators": 3,
+  "elapsedIndicators": 13,
   "revisedPreviousCount": 1,
   "events": [
     {
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-13T23:48:22.109Z"
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "Electronic Card Retail Sales m/m",
@@ -46,7 +46,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-13T23:48:22.109Z"
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "Electronic Card Retail Sales y/y",
@@ -64,7 +64,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-13T23:48:22.109Z"
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "BoJ Tankan Large All Industry Capex",
@@ -73,14 +73,16 @@
       "impact": "medium",
       "forecast": "13.4%",
       "previous": "11.3%",
-      "actual": null,
+      "actual": "11.4%",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-10-01T00:00:00Z"
+      "period": "2026-10-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "BoJ Tankan Large Manufacturing Index",
@@ -89,14 +91,16 @@
       "impact": "medium",
       "forecast": "24",
       "previous": "24",
-      "actual": null,
+      "actual": "27",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "none",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-10-01T00:00:00Z"
+      "period": "2026-10-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "BoJ Tankan Large Manufacturing Outlook",
@@ -105,14 +109,16 @@
       "impact": "medium",
       "forecast": "22",
       "previous": "21",
-      "actual": null,
+      "actual": "23",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "none",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-10-01T00:00:00Z"
+      "period": "2026-10-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "BoJ Tankan Large Non-Manufacturing Index",
@@ -137,14 +143,16 @@
       "impact": "low",
       "forecast": "29",
       "previous": "30",
-      "actual": null,
+      "actual": "31",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "none",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-10-01T00:00:00Z"
+      "period": "2026-10-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-13T23:50:31.137Z"
     },
     {
       "title": "BoJ Tankan Small All Industry Capex",
