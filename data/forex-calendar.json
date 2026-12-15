@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-15T02:26:00.254Z",
+  "fetchedAt": "2026-12-15T02:31:52.888Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 40,
-  "actualFetchedAt": "2026-12-15T02:26:00.254Z",
+  "actualCount": 43,
+  "actualFetchedAt": "2026-12-15T02:31:52.888Z",
   "forecastCount": 212,
   "previousCount": 260,
   "elapsedIndicators": 42,
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Electronic Card Retail Sales m/m",
@@ -46,7 +46,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Electronic Card Retail Sales y/y",
@@ -64,7 +64,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Large All Industry Capex",
@@ -82,7 +82,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Large Manufacturing Index",
@@ -100,7 +100,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Large Manufacturing Outlook",
@@ -118,7 +118,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Large Non-Manufacturing Index",
@@ -136,7 +136,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Large Non-Manufacturing Outlook",
@@ -154,7 +154,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Small All Industry Capex",
@@ -172,7 +172,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Small Manufacturing Index",
@@ -190,7 +190,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Small Manufacturing Outlook",
@@ -208,7 +208,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Small Non-Manufacturing Index",
@@ -226,7 +226,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "BoJ Tankan Small Non-Manufacturing Outlook",
@@ -244,7 +244,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Capacity Utilization Rate",
@@ -262,7 +262,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Industrial Production m/m",
@@ -280,7 +280,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Industrial Production y/y",
@@ -298,7 +298,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Balance of Trade",
@@ -332,7 +332,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Harmonised Inflation Rate MoM Final",
@@ -350,7 +350,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Harmonised Inflation Rate YoY Final",
@@ -368,7 +368,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Inflation Rate MoM",
@@ -386,7 +386,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Inflation Rate YoY",
@@ -404,7 +404,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Current Account",
@@ -422,7 +422,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Current Account",
@@ -440,7 +440,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Inflation Rate MoM Final",
@@ -458,7 +458,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Inflation Rate YoY Final",
@@ -476,7 +476,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Common CPI y/y",
@@ -510,7 +510,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Core CPI y/y",
@@ -528,7 +528,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "CPI m/m",
@@ -546,7 +546,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "CPI y/y",
@@ -564,7 +564,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Manufacturing Sales m/m",
@@ -582,7 +582,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Median CPI y/y",
@@ -600,7 +600,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Trimmed CPI y/y",
@@ -618,7 +618,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "12-Month BTF Auction",
@@ -636,7 +636,7 @@
       "type": "indicator",
       "period": null,
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "3-Month BTF Auction",
@@ -654,7 +654,7 @@
       "type": "indicator",
       "period": null,
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "6-Month BTF Auction",
@@ -672,7 +672,7 @@
       "type": "indicator",
       "period": null,
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "3-Month Bill Auction",
@@ -729,14 +729,16 @@
       "impact": "low",
       "forecast": "6.9%",
       "previous": "7.1%",
-      "actual": null,
+      "actual": "7.1%",
       "revisedPrevious": null,
       "countryCode": "CN",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "tentative",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "PBC New Loans",
@@ -745,14 +747,16 @@
       "impact": "medium",
       "forecast": "-0.36T",
       "previous": "-0.1T",
-      "actual": null,
+      "actual": "0.22T",
       "revisedPrevious": null,
       "countryCode": "CN",
       "unit": "currency",
       "multiplier": "trillions",
       "timeMode": "tentative",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "PBC Outstanding Loan Growth y/y",
@@ -761,14 +765,16 @@
       "impact": "low",
       "forecast": "4.6%",
       "previous": "4.7%",
-      "actual": null,
+      "actual": "4.6%",
       "revisedPrevious": null,
       "countryCode": "CN",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "tentative",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Fixed Asset Investment y/y",
@@ -786,7 +792,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Industrial Production y/y",
@@ -804,7 +810,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Industrial Production YTD y/y",
@@ -822,7 +828,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "NBS Press Conference on Economic Situation",
@@ -856,7 +862,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Retail Sales YTD y/y",
@@ -874,7 +880,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-15T02:26:00.254Z"
+      "actualFetchedAt": "2026-12-15T02:31:52.888Z"
     },
     {
       "title": "Unemployment Rate",
