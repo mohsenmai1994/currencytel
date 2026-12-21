@@ -2,14 +2,14 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T09:36:00.951Z",
+  "fetchedAt": "2026-12-21T09:40:38.574Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 5,
-  "actualFetchedAt": "2026-12-21T09:36:00.951Z",
+  "actualCount": 7,
+  "actualFetchedAt": "2026-12-21T09:40:38.574Z",
   "forecastCount": 88,
   "previousCount": 98,
-  "elapsedIndicators": 6,
+  "elapsedIndicators": 7,
   "revisedPreviousCount": 1,
   "events": [
     {
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:36:00.951Z"
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
     },
     {
       "title": "Consumer Confidence",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:36:00.951Z"
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
     },
     {
       "title": "PPI MoM",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:36:00.951Z"
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
     },
     {
       "title": "PPI YoY",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:36:00.951Z"
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
     },
     {
       "title": "Current Account",
@@ -116,7 +116,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:36:00.951Z"
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
     },
     {
       "title": "PPI YoY",
@@ -125,14 +125,34 @@
       "impact": "low",
       "forecast": "4.1%",
       "previous": "4.2%",
-      "actual": null,
+      "actual": "4.7%",
       "revisedPrevious": null,
       "countryCode": "SI",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
+    },
+    {
+      "title": "Unemployment Rate",
+      "currency": "EUR",
+      "time": "2026-12-21T09:30:00.000Z",
+      "impact": "low",
+      "forecast": "4.4%",
+      "previous": "4.3%",
+      "actual": "4.4%",
+      "revisedPrevious": null,
+      "countryCode": "SI",
+      "unit": "percent",
+      "multiplier": null,
+      "timeMode": "exact",
+      "type": "indicator",
+      "period": "2026-10-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T09:40:38.574Z"
     },
     {
       "title": "Unemployment Rate",
@@ -149,22 +169,6 @@
       "timeMode": "exact",
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z"
-    },
-    {
-      "title": "Unemployment Rate",
-      "currency": "EUR",
-      "time": "2026-12-21T10:00:00.000Z",
-      "impact": "low",
-      "forecast": "4.4%",
-      "previous": "4.3%",
-      "actual": null,
-      "revisedPrevious": null,
-      "countryCode": "SI",
-      "unit": "percent",
-      "multiplier": null,
-      "timeMode": "exact",
-      "type": "indicator",
-      "period": "2026-10-01T00:00:00Z"
     },
     {
       "title": "Bbk Monthly Report",
