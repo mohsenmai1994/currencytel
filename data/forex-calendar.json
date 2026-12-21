@@ -2,14 +2,14 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T09:26:03.501Z",
+  "fetchedAt": "2026-12-21T09:32:41.014Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 5,
-  "actualFetchedAt": "2026-12-21T09:26:03.501Z",
+  "actualFetchedAt": "2026-12-21T09:32:41.014Z",
   "forecastCount": 88,
   "previousCount": 98,
-  "elapsedIndicators": 5,
+  "elapsedIndicators": 6,
   "revisedPreviousCount": 1,
   "events": [
     {
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:26:03.501Z"
+      "actualFetchedAt": "2026-12-21T09:32:41.014Z"
     },
     {
       "title": "Consumer Confidence",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:26:03.501Z"
+      "actualFetchedAt": "2026-12-21T09:32:41.014Z"
     },
     {
       "title": "PPI MoM",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:26:03.501Z"
+      "actualFetchedAt": "2026-12-21T09:32:41.014Z"
     },
     {
       "title": "PPI YoY",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:26:03.501Z"
+      "actualFetchedAt": "2026-12-21T09:32:41.014Z"
     },
     {
       "title": "Current Account",
@@ -116,7 +116,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:26:03.501Z"
+      "actualFetchedAt": "2026-12-21T09:32:41.014Z"
     },
     {
       "title": "PPI YoY",
