@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T06:10:39.642Z",
+  "fetchedAt": "2026-12-21T06:16:22.385Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 2,
-  "actualFetchedAt": "2026-12-21T06:10:39.642Z",
+  "actualFetchedAt": "2026-12-21T06:16:22.385Z",
   "forecastCount": 88,
   "previousCount": 98,
   "elapsedIndicators": 4,
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T06:10:39.642Z"
+      "actualFetchedAt": "2026-12-21T06:16:22.385Z"
     },
     {
       "title": "Consumer Confidence",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T06:10:39.642Z"
+      "actualFetchedAt": "2026-12-21T06:16:22.385Z"
     },
     {
       "title": "PPI MoM",
