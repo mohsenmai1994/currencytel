@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T03:10:37.758Z",
+  "fetchedAt": "2026-12-21T03:16:14.057Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 1,
-  "actualFetchedAt": "2026-12-21T03:10:37.758Z",
+  "actualFetchedAt": "2026-12-21T03:16:14.057Z",
   "forecastCount": 88,
   "previousCount": 98,
   "elapsedIndicators": 1,
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T03:10:37.758Z"
+      "actualFetchedAt": "2026-12-21T03:16:14.057Z"
     },
     {
       "title": "Consumer Confidence",
