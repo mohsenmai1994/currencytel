@@ -2,14 +2,14 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T09:56:04.919Z",
+  "fetchedAt": "2026-12-21T10:02:03.678Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 7,
-  "actualFetchedAt": "2026-12-21T09:56:04.919Z",
+  "actualFetchedAt": "2026-12-21T10:02:03.678Z",
   "forecastCount": 88,
   "previousCount": 98,
-  "elapsedIndicators": 7,
+  "elapsedIndicators": 8,
   "revisedPreviousCount": 1,
   "events": [
     {
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "Consumer Confidence",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "PPI MoM",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "PPI YoY",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "Current Account",
@@ -116,7 +116,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "PPI YoY",
@@ -134,7 +134,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "Unemployment Rate",
@@ -152,7 +152,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:56:04.919Z"
+      "actualFetchedAt": "2026-12-21T10:02:03.678Z"
     },
     {
       "title": "Unemployment Rate",
