@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T06:20:53.275Z",
+  "fetchedAt": "2026-12-21T06:26:25.352Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 2,
-  "actualFetchedAt": "2026-12-21T06:20:53.275Z",
+  "actualCount": 4,
+  "actualFetchedAt": "2026-12-21T06:26:25.352Z",
   "forecastCount": 88,
   "previousCount": 98,
   "elapsedIndicators": 4,
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T06:20:53.275Z"
+      "actualFetchedAt": "2026-12-21T06:26:25.352Z"
     },
     {
       "title": "Consumer Confidence",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T06:20:53.275Z"
+      "actualFetchedAt": "2026-12-21T06:26:25.352Z"
     },
     {
       "title": "PPI MoM",
@@ -71,14 +71,16 @@
       "impact": "low",
       "forecast": "0.6%",
       "previous": "1.1%",
-      "actual": null,
+      "actual": "4.3%",
       "revisedPrevious": null,
       "countryCode": "EE",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T06:26:25.352Z"
     },
     {
       "title": "PPI YoY",
@@ -87,14 +89,16 @@
       "impact": "low",
       "forecast": "5.4%",
       "previous": "5%",
-      "actual": null,
+      "actual": "9.3%",
       "revisedPrevious": null,
       "countryCode": "EE",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T06:26:25.352Z"
     },
     {
       "title": "Current Account",
