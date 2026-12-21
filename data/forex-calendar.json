@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T09:06:07.194Z",
+  "fetchedAt": "2026-12-21T09:10:43.386Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 4,
-  "actualFetchedAt": "2026-12-21T09:06:07.194Z",
+  "actualCount": 5,
+  "actualFetchedAt": "2026-12-21T09:10:43.386Z",
   "forecastCount": 88,
   "previousCount": 98,
   "elapsedIndicators": 5,
@@ -44,7 +44,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:06:07.194Z"
+      "actualFetchedAt": "2026-12-21T09:10:43.386Z"
     },
     {
       "title": "Consumer Confidence",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:06:07.194Z"
+      "actualFetchedAt": "2026-12-21T09:10:43.386Z"
     },
     {
       "title": "PPI MoM",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:06:07.194Z"
+      "actualFetchedAt": "2026-12-21T09:10:43.386Z"
     },
     {
       "title": "PPI YoY",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T09:06:07.194Z"
+      "actualFetchedAt": "2026-12-21T09:10:43.386Z"
     },
     {
       "title": "Current Account",
@@ -107,14 +107,16 @@
       "impact": "low",
       "forecast": "-1B",
       "previous": "-0.52B",
-      "actual": null,
+      "actual": "-2.389B",
       "revisedPrevious": null,
       "countryCode": "GR",
       "unit": "currency",
       "multiplier": "billions",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-10-01T00:00:00Z"
+      "period": "2026-10-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T09:10:43.386Z"
     },
     {
       "title": "PPI YoY",
