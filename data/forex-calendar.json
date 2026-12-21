@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T11:06:11.801Z",
+  "fetchedAt": "2026-12-21T11:10:38.888Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 8,
-  "actualFetchedAt": "2026-12-21T11:06:11.801Z",
+  "actualCount": 11,
+  "actualFetchedAt": "2026-12-21T11:10:38.888Z",
   "forecastCount": 88,
   "previousCount": 98,
   "elapsedIndicators": 11,
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "Consumer Confidence",
@@ -46,7 +46,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "PPI MoM",
@@ -64,7 +64,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "PPI YoY",
@@ -82,7 +82,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "Current Account",
@@ -100,7 +100,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "PPI YoY",
@@ -118,7 +118,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "Unemployment Rate",
@@ -136,7 +136,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "Unemployment Rate",
@@ -154,7 +154,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-21T11:06:11.801Z"
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "Bbk Monthly Report",
@@ -179,14 +179,16 @@
       "impact": "low",
       "forecast": "0.4%",
       "previous": "0.8%",
-      "actual": null,
+      "actual": "1.5%",
       "revisedPrevious": null,
       "countryCode": "LV",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "PPI YoY",
@@ -195,14 +197,16 @@
       "impact": "low",
       "forecast": "3.4%",
       "previous": "3.1%",
-      "actual": null,
+      "actual": "4.5%",
       "revisedPrevious": null,
       "countryCode": "LV",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "CBI Distributive Trades",
@@ -211,14 +215,16 @@
       "impact": "medium",
       "forecast": "8",
       "previous": "9",
-      "actual": null,
+      "actual": "-16",
       "revisedPrevious": null,
       "countryCode": "GB",
       "unit": null,
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-01T00:00:00Z"
+      "period": "2026-12-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-21T11:10:38.888Z"
     },
     {
       "title": "ECB Executive Board Member Lane Speech",
