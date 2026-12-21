@@ -2,14 +2,14 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-21T01:56:02.181Z",
+  "fetchedAt": "2026-12-21T02:00:55.530Z",
   "actualStatus": "unavailable",
   "actualMatched": 0,
   "actualCount": 0,
   "actualFetchedAt": null,
   "forecastCount": 88,
   "previousCount": 98,
-  "elapsedIndicators": 0,
+  "elapsedIndicators": 1,
   "revisedPreviousCount": 0,
   "events": [
     {
