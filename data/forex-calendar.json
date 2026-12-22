@@ -2,15 +2,15 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-22T07:10:38.260Z",
+  "fetchedAt": "2026-12-22T07:16:13.709Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 19,
-  "actualFetchedAt": "2026-12-22T07:10:38.260Z",
+  "actualCount": 25,
+  "actualFetchedAt": "2026-12-22T07:16:13.709Z",
   "forecastCount": 88,
   "previousCount": 98,
   "elapsedIndicators": 28,
-  "revisedPreviousCount": 2,
+  "revisedPreviousCount": 6,
   "events": [
     {
       "title": "RBNZ Credit Card Spending y/y",
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Consumer Confidence",
@@ -46,7 +46,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "PPI MoM",
@@ -64,7 +64,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "PPI YoY",
@@ -82,7 +82,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Current Account",
@@ -100,7 +100,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "PPI YoY",
@@ -118,7 +118,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Unemployment Rate",
@@ -136,7 +136,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Unemployment Rate",
@@ -154,7 +154,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Bbk Monthly Report",
@@ -188,7 +188,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "PPI YoY",
@@ -206,7 +206,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "CBI Distributive Trades",
@@ -224,7 +224,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "ECB Executive Board Member Lane Speech",
@@ -258,7 +258,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Consumer Confidence Index",
@@ -276,7 +276,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "3-Month Bill Auction",
@@ -374,7 +374,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "BoJ Weighted Median Core CPI y/y",
@@ -392,7 +392,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Export Prices YoY",
@@ -410,7 +410,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Import Prices YoY",
@@ -428,7 +428,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "PPI YoY",
@@ -446,7 +446,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Unemployment Rate",
@@ -464,7 +464,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-22T07:10:38.260Z"
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Business Investment QoQ Final",
@@ -472,15 +472,17 @@
       "time": "2026-12-22T07:00:00.000Z",
       "impact": "low",
       "forecast": "0.4%",
-      "previous": "1.8%",
-      "actual": null,
-      "revisedPrevious": null,
+      "previous": "1.4%",
+      "actual": "2.4%",
+      "revisedPrevious": "1.8%",
       "countryCode": "GB",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": null
+      "period": null,
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Business Investment YoY Final",
@@ -488,15 +490,17 @@
       "time": "2026-12-22T07:00:00.000Z",
       "impact": "low",
       "forecast": "3%",
-      "previous": "5.2%",
-      "actual": null,
-      "revisedPrevious": null,
+      "previous": "4.9%",
+      "actual": "5.5%",
+      "revisedPrevious": "5.2%",
       "countryCode": "GB",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": null
+      "period": null,
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Current Account",
@@ -504,15 +508,17 @@
       "time": "2026-12-22T07:00:00.000Z",
       "impact": "medium",
       "forecast": "-20.1B",
-      "previous": "-19.9B",
-      "actual": null,
-      "revisedPrevious": null,
+      "previous": "-14B",
+      "actual": "-14B",
+      "revisedPrevious": "-19.9B",
       "countryCode": "GB",
       "unit": "currency",
       "multiplier": "billions",
       "timeMode": "exact",
       "type": "indicator",
-      "period": null
+      "period": null,
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "GDP Growth Rate QoQ Final",
@@ -521,14 +527,16 @@
       "impact": "low",
       "forecast": "0.7%",
       "previous": "0.5%",
-      "actual": null,
+      "actual": "0.6%",
       "revisedPrevious": null,
       "countryCode": "GB",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": null
+      "period": null,
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "GDP Growth Rate YoY Final",
@@ -537,14 +545,16 @@
       "impact": "low",
       "forecast": "1.9%",
       "previous": "1.4%",
-      "actual": null,
+      "actual": "1.8%",
       "revisedPrevious": null,
       "countryCode": "GB",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": null
+      "period": null,
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "Public Sector Net Borrowing Ex Banks",
@@ -552,15 +562,17 @@
       "time": "2026-12-22T07:00:00.000Z",
       "impact": "low",
       "forecast": "-10.9B",
-      "previous": "-17B",
-      "actual": null,
-      "revisedPrevious": null,
+      "previous": "-16.4B",
+      "actual": "-8.7B",
+      "revisedPrevious": "-17B",
       "countryCode": "GB",
       "unit": "currency",
       "multiplier": "billions",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-22T07:16:13.709Z"
     },
     {
       "title": "PPI m/m",
