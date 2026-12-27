@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-27T09:16:18.065Z",
+  "fetchedAt": "2026-12-27T09:20:44.441Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 1,
-  "actualFetchedAt": "2026-12-27T09:16:18.065Z",
+  "actualFetchedAt": "2026-12-27T09:20:44.441Z",
   "forecastCount": 82,
   "previousCount": 108,
   "elapsedIndicators": 1,
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-27T09:16:18.065Z"
+      "actualFetchedAt": "2026-12-27T09:20:44.441Z"
     },
     {
       "title": "BoJ Summary of Opinions",
