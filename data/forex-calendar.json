@@ -2,15 +2,15 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-27T23:50:38.036Z",
+  "fetchedAt": "2026-12-27T23:56:07.871Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 2,
-  "actualFetchedAt": "2026-12-27T23:50:38.036Z",
+  "actualCount": 8,
+  "actualFetchedAt": "2026-12-27T23:56:07.871Z",
   "forecastCount": 82,
   "previousCount": 108,
   "elapsedIndicators": 8,
-  "revisedPreviousCount": 0,
+  "revisedPreviousCount": 3,
   "events": [
     {
       "title": "Industrial Profit YTD y/y",
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-27T23:50:38.036Z"
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "BoJ Summary of Opinions",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-27T23:50:38.036Z"
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Industrial Production Forecast 2-month Ahead m/m",
@@ -71,14 +71,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-1.1%",
-      "actual": null,
+      "actual": "13.6%",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2027-01-01T00:00:00Z"
+      "period": "2027-01-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Industrial Production m/m",
@@ -87,14 +89,16 @@
       "impact": "medium",
       "forecast": "-0.7%",
       "previous": "-1.4%",
-      "actual": null,
+      "actual": "0.2%",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Industrial Production y/y",
@@ -103,14 +107,16 @@
       "impact": "low",
       "forecast": "1.9%",
       "previous": "-0.9%",
-      "actual": null,
+      "actual": "4.8%",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Large Retailer's Sales y/y",
@@ -119,14 +125,16 @@
       "impact": "medium",
       "forecast": "-0.4%",
       "previous": "2.4%",
-      "actual": null,
-      "revisedPrevious": null,
+      "actual": "-1%",
+      "revisedPrevious": "2.399999%",
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Retail Sales m/m",
@@ -135,14 +143,16 @@
       "impact": "high",
       "forecast": "-1.6%",
       "previous": "1.8%",
-      "actual": null,
-      "revisedPrevious": null,
+      "actual": "-0.9%",
+      "revisedPrevious": "1.899999%",
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Retail Sales y/y",
@@ -151,14 +161,16 @@
       "impact": "low",
       "forecast": "5.7%",
       "previous": "3.6%",
-      "actual": null,
-      "revisedPrevious": null,
+      "actual": "2.2%",
+      "revisedPrevious": "3.7%",
       "countryCode": "JP",
       "unit": "percent",
       "multiplier": "none",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-27T23:56:07.871Z"
     },
     {
       "title": "Boxing Day",
