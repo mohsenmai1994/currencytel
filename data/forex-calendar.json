@@ -2,14 +2,14 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-28T20:25:53.303Z",
+  "fetchedAt": "2026-12-28T20:31:38.993Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 19,
-  "actualFetchedAt": "2026-12-28T20:25:53.303Z",
+  "actualCount": 36,
+  "actualFetchedAt": "2026-12-28T20:31:38.993Z",
   "forecastCount": 82,
   "previousCount": 108,
-  "elapsedIndicators": 23,
+  "elapsedIndicators": 40,
   "revisedPreviousCount": 11,
   "events": [
     {
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "BoJ Summary of Opinions",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Industrial Production Forecast 2-month Ahead m/m",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2027-01-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Industrial Production m/m",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Industrial Production y/y",
@@ -116,7 +116,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Large Retailer's Sales y/y",
@@ -134,7 +134,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Sales m/m",
@@ -152,7 +152,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Sales y/y",
@@ -170,7 +170,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Boxing Day",
@@ -236,7 +236,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Consumer Confidence",
@@ -254,7 +254,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -272,7 +272,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -290,7 +290,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -308,7 +308,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -326,7 +326,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Goods Trade Balance",
@@ -344,7 +344,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Inventories excl. Autos m/m",
@@ -362,7 +362,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Retail Inventories m/m",
@@ -380,7 +380,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Wholesale Inventories m/m",
@@ -398,7 +398,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Dallas Fed Manufacturing Index",
@@ -416,7 +416,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T20:25:53.303Z"
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "3-Month Bill Auction",
@@ -489,14 +489,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "-88.5K",
-      "actual": null,
+      "actual": "-99.5K",
       "revisedPrevious": null,
       "countryCode": "AU",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC CAD Non-Commercial Net Positions",
@@ -505,14 +507,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-126.1K",
-      "actual": null,
+      "actual": "-138.7K",
       "revisedPrevious": null,
       "countryCode": "CA",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC CHF Non-Commercial Net Positions",
@@ -521,14 +525,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-20.8K",
-      "actual": null,
+      "actual": "-21.6K",
       "revisedPrevious": null,
       "countryCode": "CH",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC EUR Non-Commercial Net Positions",
@@ -537,14 +543,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "-80.3K",
-      "actual": null,
+      "actual": "-83.1K",
       "revisedPrevious": null,
       "countryCode": "EU",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC JPY Non-Commercial Net Positions",
@@ -553,14 +561,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "4.8K",
-      "actual": null,
+      "actual": "17.5K",
       "revisedPrevious": null,
       "countryCode": "JP",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC NZD Non-Commercial Net Positions",
@@ -569,14 +579,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-45.9K",
-      "actual": null,
+      "actual": "-45K",
       "revisedPrevious": null,
       "countryCode": "NZ",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Aluminium Non-Commercial Net Positions",
@@ -585,14 +597,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-2.7K",
-      "actual": null,
+      "actual": "-2.7K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Copper Non-Commercial Net Positions",
@@ -601,14 +615,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "13.7K",
-      "actual": null,
+      "actual": "13.8K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Corn Non-Commercial Net Positions",
@@ -617,14 +633,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-79.6K",
-      "actual": null,
+      "actual": "-92.9K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Crude Oil Non-Commercial Net Positions",
@@ -633,14 +651,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "28.8K",
-      "actual": null,
+      "actual": "30K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Gold Non-Commercial Net Positions",
@@ -649,14 +669,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "168.6K",
-      "actual": null,
+      "actual": "169.8K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Nasdaq 100 Non-Commercial Net Positions",
@@ -665,14 +687,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "22.3K",
-      "actual": null,
+      "actual": "41.2K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Natural Gas Non-Commercial Net Positions",
@@ -681,14 +705,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-245.7K",
-      "actual": null,
+      "actual": "-233.2K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC S&P 500 Non-Commercial Net Positions",
@@ -697,14 +723,16 @@
       "impact": "medium",
       "forecast": null,
       "previous": "-46.2K",
-      "actual": null,
+      "actual": "-112.2K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Silver Non-Commercial Net Positions",
@@ -713,14 +741,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "13.5K",
-      "actual": null,
+      "actual": "11.8K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Soybeans Non-Commercial Net Positions",
@@ -729,14 +759,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "140.3K",
-      "actual": null,
+      "actual": "142.7K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "CFTC Wheat Non-Commercial Net Positions",
@@ -745,14 +777,16 @@
       "impact": "low",
       "forecast": null,
       "previous": "-61.2K",
-      "actual": null,
+      "actual": "-54.7K",
       "revisedPrevious": null,
       "countryCode": "US",
       "unit": "position",
       "multiplier": "thousands",
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-12-22T00:00:00Z"
+      "period": "2026-12-22T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T20:31:38.993Z"
     },
     {
       "title": "Consumer Confidence",
