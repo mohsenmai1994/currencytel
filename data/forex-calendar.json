@@ -2,15 +2,15 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2026-12-28T11:35:41.197Z",
+  "fetchedAt": "2026-12-28T11:40:42.172Z",
   "actualStatus": "partial",
   "actualMatched": 0,
-  "actualCount": 12,
-  "actualFetchedAt": "2026-12-28T11:35:41.197Z",
+  "actualCount": 14,
+  "actualFetchedAt": "2026-12-28T11:40:42.172Z",
   "forecastCount": 82,
   "previousCount": 108,
   "elapsedIndicators": 14,
-  "revisedPreviousCount": 5,
+  "revisedPreviousCount": 7,
   "events": [
     {
       "title": "Industrial Profit YTD y/y",
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "BoJ Summary of Opinions",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Industrial Production Forecast 2-month Ahead m/m",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2027-01-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Industrial Production m/m",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Industrial Production y/y",
@@ -116,7 +116,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Large Retailer's Sales y/y",
@@ -134,7 +134,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Retail Sales m/m",
@@ -152,7 +152,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Retail Sales y/y",
@@ -170,7 +170,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Boxing Day",
@@ -236,7 +236,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Consumer Confidence",
@@ -254,7 +254,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -272,7 +272,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -290,7 +290,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2026-12-28T11:35:41.197Z"
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -298,15 +298,17 @@
       "time": "2026-12-28T11:00:00.000Z",
       "impact": "low",
       "forecast": "-0.8%",
-      "previous": "2.2%",
-      "actual": null,
-      "revisedPrevious": null,
+      "previous": "1.5%",
+      "actual": "-0.5%",
+      "revisedPrevious": "2.2%",
       "countryCode": "PT",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -314,15 +316,17 @@
       "time": "2026-12-28T11:00:00.000Z",
       "impact": "low",
       "forecast": "1.7%",
-      "previous": "2.1%",
-      "actual": null,
-      "revisedPrevious": null,
+      "previous": "1.7%",
+      "actual": "-0.1%",
+      "revisedPrevious": "2.1%",
       "countryCode": "PT",
       "unit": "percent",
       "multiplier": null,
       "timeMode": "exact",
       "type": "indicator",
-      "period": "2026-11-01T00:00:00Z"
+      "period": "2026-11-01T00:00:00Z",
+      "actualSource": "biquote",
+      "actualFetchedAt": "2026-12-28T11:40:42.172Z"
     },
     {
       "title": "Goods Trade Balance",
