@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "car.ir",
-  "checked_at": "2027-01-01T10:40:37+00:00",
+  "checked_at": "2027-01-01T11:10:37+00:00",
   "fetched_at": "2027-01-01T10:40:37+00:00",
   "items": [
     {
@@ -16,7 +16,7 @@
       "source_age": "1.2٪ یک روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/iran-khodro",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": 2134000000,
       "factory_observed_at": "2026-12-31T10:40:37+00:00",
@@ -38,7 +38,7 @@
       "source_age": "1.5٪ یک روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/iran-khodro",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": 2083000000,
       "factory_observed_at": "2026-12-31T10:40:37+00:00",
@@ -60,7 +60,7 @@
       "source_age": "1.2٪ یک روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/iran-khodro",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": 2470000000,
       "factory_observed_at": "2026-12-31T10:40:37+00:00",
@@ -82,7 +82,7 @@
       "source_age": "0.6٪ یک روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/iran-khodro",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": 1870000000,
       "factory_observed_at": "2026-12-31T10:40:37+00:00",
@@ -104,7 +104,7 @@
       "source_age": "0.7٪ یک روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/iran-khodro",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": 1622700000,
       "factory_observed_at": "2026-12-31T10:40:37+00:00",
@@ -126,7 +126,7 @@
       "source_age": "0.9٪ یک روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/iran-khodro",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": 3200000000,
       "factory_observed_at": "2026-12-31T10:40:37+00:00",
@@ -690,6 +690,6 @@
     }
   ],
   "missing": [],
-  "fresh_count": 6,
+  "fresh_count": 0,
   "expected_count": 10
 }
