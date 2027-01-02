@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "car.ir",
-  "checked_at": "2027-01-02T18:18:11+00:00",
+  "checked_at": "2027-01-02T18:50:53+00:00",
   "fetched_at": "2027-01-02T18:18:11+00:00",
   "items": [
     {
@@ -148,7 +148,7 @@
       "source_age": "2 روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/saipa",
-      "data_status": "observed",
+      "data_status": "cached",
       "social": false,
       "factory_price": null,
       "factory_observed_at": null,
@@ -728,6 +728,6 @@
     }
   ],
   "missing": [],
-  "fresh_count": 1,
+  "fresh_count": 0,
   "expected_count": 10
 }
