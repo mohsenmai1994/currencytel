@@ -2,11 +2,11 @@
   "ok": true,
   "schema_version": 1,
   "source": "biquote",
-  "fetchedAt": "2027-01-02T01:10:58.112Z",
+  "fetchedAt": "2027-01-02T01:16:44.284Z",
   "actualStatus": "partial",
   "actualMatched": 0,
   "actualCount": 106,
-  "actualFetchedAt": "2027-01-02T01:10:58.112Z",
+  "actualFetchedAt": "2027-01-02T01:16:44.284Z",
   "forecastCount": 82,
   "previousCount": 105,
   "elapsedIndicators": 121,
@@ -28,7 +28,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "BoJ Summary of Opinions",
@@ -62,7 +62,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Industrial Production Forecast 2-month Ahead m/m",
@@ -80,7 +80,7 @@
       "type": "indicator",
       "period": "2027-01-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Industrial Production m/m",
@@ -98,7 +98,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Industrial Production y/y",
@@ -116,7 +116,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Large Retailer's Sales y/y",
@@ -134,7 +134,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales m/m",
@@ -152,7 +152,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales y/y",
@@ -170,7 +170,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Boxing Day",
@@ -236,7 +236,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Consumer Confidence",
@@ -254,7 +254,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -272,7 +272,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -290,7 +290,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -308,7 +308,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -326,7 +326,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Goods Trade Balance",
@@ -344,7 +344,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Inventories excl. Autos m/m",
@@ -362,7 +362,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Inventories m/m",
@@ -380,7 +380,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Wholesale Inventories m/m",
@@ -398,7 +398,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Dallas Fed Manufacturing Index",
@@ -416,7 +416,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "3-Month Bill Auction",
@@ -498,7 +498,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC CAD Non-Commercial Net Positions",
@@ -516,7 +516,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC CHF Non-Commercial Net Positions",
@@ -534,7 +534,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC EUR Non-Commercial Net Positions",
@@ -552,7 +552,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC JPY Non-Commercial Net Positions",
@@ -570,7 +570,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC NZD Non-Commercial Net Positions",
@@ -588,7 +588,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Aluminium Non-Commercial Net Positions",
@@ -606,7 +606,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Copper Non-Commercial Net Positions",
@@ -624,7 +624,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Corn Non-Commercial Net Positions",
@@ -642,7 +642,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Crude Oil Non-Commercial Net Positions",
@@ -660,7 +660,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Gold Non-Commercial Net Positions",
@@ -678,7 +678,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Nasdaq 100 Non-Commercial Net Positions",
@@ -696,7 +696,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Natural Gas Non-Commercial Net Positions",
@@ -714,7 +714,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC S&P 500 Non-Commercial Net Positions",
@@ -732,7 +732,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Silver Non-Commercial Net Positions",
@@ -750,7 +750,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Soybeans Non-Commercial Net Positions",
@@ -768,7 +768,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CFTC Wheat Non-Commercial Net Positions",
@@ -786,7 +786,7 @@
       "type": "indicator",
       "period": "2026-12-22T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Industrial Production MoM",
@@ -804,7 +804,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Industrial Production YoY",
@@ -822,7 +822,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -840,7 +840,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "UniCredit Bank Manufacturing PMI",
@@ -858,7 +858,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "HPI",
@@ -876,7 +876,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "HPI m/m",
@@ -894,7 +894,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "HPI y/y",
@@ -912,7 +912,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "S&P/CS HPI Composite-20 n.s.a. m/m",
@@ -978,7 +978,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Dallas Fed Services Revenues",
@@ -996,7 +996,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "7-Year Note Auction",
@@ -1030,7 +1030,7 @@
       "type": "indicator",
       "period": "2026-11-30T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Consumer Confidence",
@@ -1048,7 +1048,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "GDP YoY",
@@ -1066,7 +1066,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Export Price Index m/m",
@@ -1084,7 +1084,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Export Price Index y/y",
@@ -1102,7 +1102,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Import Price Index m/m",
@@ -1120,7 +1120,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Import Price Index y/y",
@@ -1138,7 +1138,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Nationwide Housing Prices MoM",
@@ -1156,7 +1156,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Nationwide Housing Prices YoY",
@@ -1174,7 +1174,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "KOF Economic Barometer",
@@ -1208,7 +1208,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Consumer Confidence",
@@ -1226,7 +1226,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CPI m/m",
@@ -1244,7 +1244,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "CPI y/y",
@@ -1262,7 +1262,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "HICP m/m",
@@ -1280,7 +1280,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "HICP y/y",
@@ -1298,7 +1298,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "PPI MoM",
@@ -1316,7 +1316,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "PPI YoY",
@@ -1334,7 +1334,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales y/y",
@@ -1352,7 +1352,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Credit Suisse Economic Expectations",
@@ -1386,7 +1386,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Consumer Confidence",
@@ -1404,7 +1404,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Current Account",
@@ -1422,7 +1422,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "ECB Households Loans y/y",
@@ -1440,7 +1440,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "ECB M3 Money Supply y/y",
@@ -1458,7 +1458,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "ECB Non-Financial Corporations Loans y/y",
@@ -1476,7 +1476,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "ECB Private Sector Loans y/y",
@@ -1494,7 +1494,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Harmonised Inflation Rate YoY",
@@ -1512,7 +1512,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Inflation Rate MoM",
@@ -1530,7 +1530,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Inflation Rate YoY",
@@ -1548,7 +1548,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "PPI YoY",
@@ -1566,7 +1566,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -1584,7 +1584,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -1602,7 +1602,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Inflation Rate MoM Prel",
@@ -1620,7 +1620,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Inflation Rate YoY Prel",
@@ -1638,7 +1638,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -1656,7 +1656,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -1674,7 +1674,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Total Credit YoY",
@@ -1692,7 +1692,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "MNI Chicago Business Barometer",
@@ -1710,7 +1710,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Crude Oil Imports Change",
@@ -1728,7 +1728,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Crude Oil Stocks Change",
@@ -1746,7 +1746,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Cushing Crude Oil Stocks Change",
@@ -1764,7 +1764,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Distillate Fuel Production Change",
@@ -1782,7 +1782,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Distillates Stocks Change",
@@ -1800,7 +1800,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Gasoline Production Change",
@@ -1818,7 +1818,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Gasoline Stocks Change",
@@ -1836,7 +1836,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Heating Oil Stocks Change",
@@ -1854,7 +1854,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Refinery Crude Oil Daily Inputs Change",
@@ -1872,7 +1872,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Refinery Utilization Rate Change",
@@ -1890,7 +1890,7 @@
       "type": "indicator",
       "period": "2026-12-25T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Baker Hughes US Oil Rig Count",
@@ -1908,7 +1908,7 @@
       "type": "indicator",
       "period": "2026-12-30T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Baker Hughes US Total Rig Count",
@@ -1926,7 +1926,7 @@
       "type": "indicator",
       "period": "2026-12-30T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "FOMC Minutes",
@@ -1992,7 +1992,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Manufacturing PMI",
@@ -2010,7 +2010,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Non-Manufacturing PMI",
@@ -2028,7 +2028,7 @@
       "type": "indicator",
       "period": "2026-12-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales MoM",
@@ -2046,7 +2046,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -2064,7 +2064,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Current Account",
@@ -2082,7 +2082,7 @@
       "type": "indicator",
       "period": null,
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Industrial Production YoY",
@@ -2100,7 +2100,7 @@
       "type": "indicator",
       "period": "2026-11-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Retail Sales YoY",
@@ -2118,7 +2118,7 @@
       "type": "indicator",
       "period": "2026-10-01T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Continuing Jobless Claims",
@@ -2136,7 +2136,7 @@
       "type": "indicator",
       "period": "2026-12-19T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Initial Jobless Claims",
@@ -2154,7 +2154,7 @@
       "type": "indicator",
       "period": "2026-12-26T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Initial Jobless Claims 4-Week Average",
@@ -2172,7 +2172,7 @@
       "type": "indicator",
       "period": "2026-12-26T00:00:00Z",
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "Current Account",
@@ -2190,7 +2190,7 @@
       "type": "indicator",
       "period": null,
       "actualSource": "biquote",
-      "actualFetchedAt": "2027-01-02T01:10:58.112Z"
+      "actualFetchedAt": "2027-01-02T01:16:44.284Z"
     },
     {
       "title": "EIA Natural Gas Storage Change",
