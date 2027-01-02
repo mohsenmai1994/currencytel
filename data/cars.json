@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "car.ir",
-  "checked_at": "2027-01-02T17:47:13+00:00",
-  "fetched_at": "2027-01-02T17:47:13+00:00",
+  "checked_at": "2027-01-02T18:18:11+00:00",
+  "fetched_at": "2027-01-02T18:18:11+00:00",
   "items": [
     {
       "id": "car-207-auto-1405",
@@ -143,8 +143,8 @@
       "brand": "سایپا",
       "value": 1940000000,
       "unit": "تومان",
-      "received_at": "2027-01-02T17:47:13+00:00",
-      "price_observed_at": "2026-12-31T17:47:13+00:00",
+      "received_at": "2027-01-02T18:18:11+00:00",
+      "price_observed_at": "2026-12-31T18:18:11+00:00",
       "source_age": "2 روز پیش",
       "source": "car.ir",
       "source_url": "https://car.ir/prices/saipa",
